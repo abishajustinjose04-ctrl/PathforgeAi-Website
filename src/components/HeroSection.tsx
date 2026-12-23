@@ -139,7 +139,7 @@ export function HeroSection({ onWatchDemo }: HeroSectionProps) {
                   09 Modules
                 </p>
                 <p className="mt-0.5 text-xs font-medium text-[#211B32]">
-                  Academic & Career Readiness
+                  Academic and Career Readiness
                 </p>
               </motion.div>
 
