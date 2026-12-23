@@ -7,7 +7,7 @@ interface HeroSectionProps {
   onWatchDemo: () => void;
 }
 
-const FOUNDATIONS = [
+const FOUNDATIONSwr = [
   { label: '9 Implemented Modules', detail: 'Available in the live workspace' },
   { label: 'Transparent Calculations', detail: 'Clear academic & career weighting' },
   { label: 'Independent Navigation', detail: 'Use any tool when you need it' },
