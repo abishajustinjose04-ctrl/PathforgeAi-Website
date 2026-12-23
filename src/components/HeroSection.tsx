@@ -61,8 +61,7 @@ export function HeroSection({ onWatchDemo }: HeroSectionProps) {
               className="mt-6 max-w-[54ch] text-base leading-[1.7] text-[#5A5368] sm:text-[17px]"
             >
               Discover your strengths, understand your academic progress and explore the
-              possibilities ahead with PathForge AI — your journey from potential to
-              readiness.
+              possibilities ahead with PathForge AI — your journey from potential to readiness starts here.
             </motion.p>
 
             <motion.div
