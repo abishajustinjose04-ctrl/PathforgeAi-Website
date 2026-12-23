@@ -48,7 +48,7 @@ export function HeroSection({ onWatchDemo }: HeroSectionProps) {
               transition={{ duration: 0.55, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
               className="mt-4 text-[clamp(2.35rem,4.4vw,3.75rem)] font-bold leading-[1.08] tracking-[-0.025em] text-[#211B32]"
             >
-              Your Potential Deserves a{' '}
+              
               <span className="font-serif font-normal italic text-[#6B46C1]">
                 Clearer Path.
               </span>
