@@ -39,7 +39,7 @@ export function HeroSection({ onWatchDemo }: HeroSectionProps) {
               transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
               className="text-xs font-medium tracking-wide text-[#6B46C1]"
             >
-              PathForge AI · Potential to Readiness
+              PathForge AI 
             </motion.p>
 
             <motion.h1
